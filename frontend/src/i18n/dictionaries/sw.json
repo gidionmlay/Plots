@@ -1,0 +1,129 @@
+{
+  "app": {
+    "name": "Ardhi Market",
+    "prototypeTag": "Mfano wa Awali",
+    "tagline": "Jukwaa la soko la ardhi na usimamizi wa madalali nchini Tanzania.",
+    "phaseNoticeTitle": "Awamu ya 2 — Usajili wa Viwanja na Uchoraji wa Mipaka",
+    "phaseNoticeBody": "Orodha ya viwanja vya dalali, fomu ya hatua 5, uchoraji wa mipaka kwenye ramani ya MapLibre/Terra Draw, makadirio ya ukubwa, na tafsiri za Kiingereza/Kiswahili vimewashwa.",
+    "openDesignSystem": "Fungua Muonekano wa Mfumo wa UI",
+    "openBrokerWorkspace": "Fungua Eneo la Dalali"
+  },
+  "language": {
+    "label": "Lugha",
+    "switchTo": "English"
+  },
+  "navigation": {
+    "menu": "Fungua menyu ya usogezaji",
+    "closeMenu": "Funga menyu ya usogezaji",
+    "skipToContent": "Ruka hadi maudhui makuu",
+    "brokerWorkspace": "Eneo la Dalali",
+    "plotInventory": "Orodha ya Viwanja",
+    "registerPlot": "Sajili Kiwanja Kipya",
+    "publicMarketplace": "Soko la Ardhi",
+    "adminDashboard": "Usimamizi",
+    "designSystem": "Mfumo wa UI"
+  },
+  "listingStatus": {
+    "draft": "Rasimu",
+    "submitted": "Imewasilishwa",
+    "under_review": "Inakaguliwa",
+    "published": "Imechapishwa",
+    "reserved": "Imehifadhiwa",
+    "sold": "Imeuzwa",
+    "withdrawn": "Imeondolewa",
+    "rejected": "Imekataliwa"
+  },
+  "boundaryTrust": {
+    "broker_drawn": "Mpaka wa makadirio (umechorwa na dalali)",
+    "broker_drawn_detail": "Umechorwa na dalali kwa mwongozo wa eneo pekee. Si upimaji rasmi wa ardhi.",
+    "survey_supported": "Hati ya upimaji imeambatanishwa — inasubiri uhakiki",
+    "survey_supported_detail": "Nyaraka za upimaji zimepakiwa na zinasubiri ukaguzi.",
+    "authoritatively_verified": "Mpaka uliothibitishwa rasmi",
+    "authoritatively_verified_detail": "Taarifa za mpaka zimethibitishwa kupitia utaratibu rasmi ulioidhinishwa."
+  },
+  "units": {
+    "approxPrefix": "Takriban",
+    "sqm": "m²",
+    "acres": "ekari",
+    "hectares": "ha",
+    "perSqm": "/ m²",
+    "negotiable": "Bei inazungumzika",
+    "installments": "Malipo kwa awamu",
+    "areaUnavailable": "Ukubwa haujawekwa"
+  },
+  "broker": {
+    "inventoryTitle": "Orodha ya Viwanja",
+    "inventorySubtitle": "Simamia viwanja vyako, mipaka ya makadirio, na hali za matangazo.",
+    "searchPlaceholder": "Tafuta kwa jina, mkoa, wilaya, au kata...",
+    "allStatuses": "Vyote",
+    "emptyTitle": "Hakuna viwanja vinavyolingana na utafutaji",
+    "emptyDescription": "Sajili kiwanja kipya au futa kichujio ili kuona orodha yako.",
+    "editPlot": "Hariri Kiwanja",
+    "markReserved": "Weka Imehifadhiwa",
+    "markSold": "Weka Imeuzwa",
+    "withdraw": "Ondoa Tangazo",
+    "backToInventory": "Rudi kwenye Orodha",
+    "draftAutosaved": "Rasimu imehifadhiwa"
+  },
+  "wizard": {
+    "newPlotTitle": "Sajili Kiwanja Kipya",
+    "editPlotTitle": "Hariri Usajili wa Kiwanja",
+    "steps": {
+      "basics": "Eneo na Taarifa Kuu",
+      "boundary": "Mpaka wa Kiwanja",
+      "pricing": "Sifa na Bei",
+      "media": "Nyaraka na Picha",
+      "review": "Kagua na Wasilisha"
+    },
+    "next": "Endelea",
+    "back": "Rudi Nyuma",
+    "saveDraft": "Hifadhi kama Rasimu",
+    "submitReview": "Wasilisha kwa Ukaguzi",
+    "submitConfirmTitle": "Wasilisha tangazo kwa ukaguzi?",
+    "submitConfirmBody": "Taarifa za kiwanja na mpaka wa makadirio zitatumwa kwa msimamizi kwa ukaguzi kabla ya kuchapishwa sokoni.",
+    "savedSuccess": "Kiwanja kimehifadhiwa."
+  },
+  "mapEditor": {
+    "standardLayer": "Ramani ya Kawaida",
+    "satelliteLayer": "Setilaiti",
+    "drawPolygon": "Chora Mpaka",
+    "editVertices": "Hariri Pembe",
+    "undo": "Tendua",
+    "redo": "Rudia",
+    "clear": "Futa",
+    "clearConfirmTitle": "Futa mpaka uliochorwa?",
+    "clearConfirmBody": "Hii itaondoa mpaka wa sasa kwenye ramani. Unaweza kuchora upya baadaye.",
+    "locateMe": "Eneo Langu",
+    "jumpPlaceholder": "Tafuta mkoa/wilaya au weka lat, lng...",
+    "jumpButton": "Nenda",
+    "manualToggle": "Kuingiza Kuratibu kwa Kibodi",
+    "applyCoordinates": "Tumia Kuratibu",
+    "instructions": "Bofya kwenye ramani kuweka pembe za kiwanja. Bofya nukta ya kwanza tena kufunga mpaka.",
+    "activeDrawHint": "Hali ya kuchora imewashwa — weka pembe kisha funga kwenye nukta ya kwanza.",
+    "activeSelectHint": "Hali ya kuhariri imewashwa — bofya mpaka kusogeza pembe.",
+    "noBoundaryYet": "Hakuna mpaka uliochorwa bado.",
+    "mapUnavailableTitle": "Ramani shirikishi haipatikani",
+    "mapUnavailableBody": "WebGL au vigae vya ramani havikuweza kupakia. Taarifa zako za fomu zimehifadhiwa; unaweza kuingiza kuratibu hapa chini au kuhifadhi kama rasimu.",
+    "errors": {
+      "MISSING_POLYGON": "Hakuna mpaka uliochorwa bado.",
+      "INSUFFICIENT_VERTICES": "Mpaka wa kiwanja unahitaji angalau pembe 3 tofauti.",
+      "INVALID_COORDINATES": "Baadhi ya kuratibu ziko nje ya mipaka sahihi ya WGS 84.",
+      "RING_NOT_CLOSED": "Mpaka lazima ufungwe kwenye nukta ya kwanza.",
+      "SELF_INTERSECTING": "Mistari ya mpaka inakatana. Sogeza pembe ili mistari isikatane.",
+      "ZERO_AREA": "Mpaka uliochorwa una ukubwa wa sifuri. Weka pembe kuzunguka kiwanja."
+    }
+  },
+  "demoData": {
+    "badge": "Data ya mfano ya maonyesho",
+    "disclaimer": "Rekodi zinazoonekana wakati wa maendeleo ya mfano ni za maonyesho pekee, si matangazo halisi ya soko."
+  },
+  "common": {
+    "required": "Inahitajika",
+    "close": "Funga",
+    "cancel": "Ghairi",
+    "confirm": "Thibitisha",
+    "loading": "Inapakia",
+    "yes": "Ndiyo",
+    "no": "Hapana"
+  }
+}

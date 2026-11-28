@@ -1,0 +1,129 @@
+{
+  "app": {
+    "name": "Ardhi Market",
+    "prototypeTag": "Prototype",
+    "tagline": "Tanzania land marketplace and broker management platform.",
+    "phaseNoticeTitle": "Phase 2 — Broker Plot Registration & Boundary Editor",
+    "phaseNoticeBody": "Broker plot inventory, guided 5-step plot registration, interactive MapLibre/Terra Draw boundary drawing, approximate area estimation, and English/Swahili localization are active.",
+    "openDesignSystem": "Open Design System Preview",
+    "openBrokerWorkspace": "Open Broker Workspace"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "Kiswahili"
+  },
+  "navigation": {
+    "menu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "skipToContent": "Skip to main content",
+    "brokerWorkspace": "Broker Workspace",
+    "plotInventory": "Plot Inventory",
+    "registerPlot": "Register New Plot",
+    "publicMarketplace": "Marketplace",
+    "adminDashboard": "Admin",
+    "designSystem": "Design System"
+  },
+  "listingStatus": {
+    "draft": "Draft",
+    "submitted": "Submitted",
+    "under_review": "Under Review",
+    "published": "Published",
+    "reserved": "Reserved",
+    "sold": "Sold",
+    "withdrawn": "Withdrawn",
+    "rejected": "Rejected"
+  },
+  "boundaryTrust": {
+    "broker_drawn": "Indicative boundary (broker-drawn)",
+    "broker_drawn_detail": "Drawn manually by the broker for location guidance only. Not an official cadastral or surveyed boundary.",
+    "survey_supported": "Survey document attached — pending review",
+    "survey_supported_detail": "Supporting survey documentation has been uploaded and is awaiting review.",
+    "authoritatively_verified": "Authoritatively verified boundary",
+    "authoritatively_verified_detail": "Boundary information confirmed through an approved authoritative verification process."
+  },
+  "units": {
+    "approxPrefix": "Approx.",
+    "sqm": "m²",
+    "acres": "acres",
+    "hectares": "ha",
+    "perSqm": "/ m²",
+    "negotiable": "Negotiable",
+    "installments": "Installments available",
+    "areaUnavailable": "Area not provided"
+  },
+  "broker": {
+    "inventoryTitle": "Plot Inventory",
+    "inventorySubtitle": "Manage your registered plots, indicative boundaries, and listing statuses.",
+    "searchPlaceholder": "Search by title, region, district, or ward...",
+    "allStatuses": "All",
+    "emptyTitle": "No plots match your filter",
+    "emptyDescription": "Register a new plot or clear the search filter to view your inventory.",
+    "editPlot": "Edit Plot",
+    "markReserved": "Mark Reserved",
+    "markSold": "Mark Sold",
+    "withdraw": "Withdraw",
+    "backToInventory": "Back to Inventory",
+    "draftAutosaved": "Draft saved locally"
+  },
+  "wizard": {
+    "newPlotTitle": "Register New Plot",
+    "editPlotTitle": "Edit Plot Registration",
+    "steps": {
+      "basics": "Location & Basics",
+      "boundary": "Plot Boundary",
+      "pricing": "Characteristics & Pricing",
+      "media": "Documents & Photos",
+      "review": "Review & Submit"
+    },
+    "next": "Continue",
+    "back": "Previous",
+    "saveDraft": "Save as Draft",
+    "submitReview": "Submit for Review",
+    "submitConfirmTitle": "Submit listing for admin review?",
+    "submitConfirmBody": "Your plot details and indicative boundary will be queued for administrative moderation before appearing on the public marketplace.",
+    "savedSuccess": "Plot saved successfully."
+  },
+  "mapEditor": {
+    "standardLayer": "Standard Map",
+    "satelliteLayer": "Satellite",
+    "drawPolygon": "Draw Polygon",
+    "editVertices": "Edit Vertices",
+    "undo": "Undo",
+    "redo": "Redo",
+    "clear": "Clear",
+    "clearConfirmTitle": "Clear drawn boundary?",
+    "clearConfirmBody": "This removes the current polygon from the map. You can draw a new boundary afterward.",
+    "locateMe": "My Location",
+    "jumpPlaceholder": "Search region/district or enter lat, lng...",
+    "jumpButton": "Go",
+    "manualToggle": "Keyboard / Coordinate Entry",
+    "applyCoordinates": "Apply Coordinates",
+    "instructions": "Click on the map to place corner points around the plot. Click the first point again to close the boundary.",
+    "activeDrawHint": "Drawing mode active — tap/click vertices and close on the first point.",
+    "activeSelectHint": "Edit mode active — click the polygon to drag corners or midpoints.",
+    "noBoundaryYet": "No boundary drawn yet.",
+    "mapUnavailableTitle": "Interactive map unavailable",
+    "mapUnavailableBody": "WebGL or map tiles could not load. Your plot form data is preserved; you may enter coordinates manually below or save as a draft.",
+    "errors": {
+      "MISSING_POLYGON": "No boundary polygon is drawn yet.",
+      "INSUFFICIENT_VERTICES": "A plot boundary needs at least 3 distinct corner points.",
+      "INVALID_COORDINATES": "One or more coordinates are outside valid WGS 84 bounds.",
+      "RING_NOT_CLOSED": "The polygon boundary must be closed.",
+      "SELF_INTERSECTING": "Boundary edges cross each other. Drag vertices so lines do not intersect.",
+      "ZERO_AREA": "The drawn polygon has zero area. Place corners around the plot perimeter."
+    }
+  },
+  "demoData": {
+    "badge": "Sample demonstration data",
+    "disclaimer": "Records shown during prototype development are illustrative sample records, not live marketplace listings."
+  },
+  "common": {
+    "required": "Required",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading",
+    "yes": "Yes",
+    "no": "No"
+  }
+}

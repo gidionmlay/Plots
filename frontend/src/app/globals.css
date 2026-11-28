@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  /* Surfaces */
+  --bg-canvas: #FAF7F0;
+  --bg-surface: #FFFFFF;
+  --bg-surface-warm: #FEF4D5;
+  --bg-surface-muted: #F3EDE2;
+
+  /* Text */
+  --text-primary: #2C1810;
+  --text-secondary: #5C4A3E;
+  --text-muted: #6E5B4E;
+
+  /* Borders */
+  --border-subtle: #E5DAC7;
+  --border-strong: #8F7E68;
+
+  /* Brand Actions */
+  --brand-primary: #2C1810;
+  --brand-primary-hover: #43261A;
+  --brand-primary-foreground: #FFFFFF;
+  --brand-accent: #E6D17B;
+  --brand-accent-soft: #F1E49A;
+
+  /* Focus */
+  --focus-ring: #9A5B13;
+
+  /* Semantic Statuses */
+  --status-success-bg: #EAF7EE;
+  --status-success-fg: #14532D;
+  --status-success-border: #86EFAC;
+
+  --status-warning-bg: #FEF3C7;
+  --status-warning-fg: #7C2D12;
+  --status-warning-border: #F59E0B;
+
+  --status-danger-bg: #FEE2E2;
+  --status-danger-fg: #991B1B;
+  --status-danger-border: #FCA5A5;
+
+  --status-info-bg: #EFF6FF;
+  --status-info-fg: #1E3A8A;
+  --status-info-border: #93C5FD;
+
+  --status-neutral-bg: #F3EFEA;
+  --status-neutral-fg: #3F342E;
+  --status-neutral-border: #D6CCC2;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-pill: 9999px;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-warm: var(--bg-surface-warm);
+  --color-surface-muted: var(--bg-surface-muted);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-hover: var(--brand-primary-hover);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-soft: var(--brand-accent-soft);
+  --color-focus-ring: var(--focus-ring);
+  --font-heading: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
